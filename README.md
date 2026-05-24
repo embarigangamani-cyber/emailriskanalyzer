@@ -1,1 +1,1 @@
-# emailriskanalyzer
+Email Risk Analyzer is a Python-based application designed to detect potentially unsafe email messages. The system analyzes email content for suspicious patterns such as urgent requests, unknown links, phishing keywords, and prompts for sensitive information like passwords or OTPs. Based on the detected risks, the program classifies emails as Safe, Suspicious, or High Risk to improve email security awareness and phishing detection.
